@@ -84,4 +84,5 @@ Fonts: Geist and Martian Mono, SIL Open Font License 1.1.
 
 ---
 
-Want a Jarvis built for your own use case? DM [@starloom.in](https://instagram.com/starloom.in). Leave a ⭐ if you like it!
+Want a Jarvis built for your own use case? DM [
+.@mr_shivam_india12 https://www.instagram.com/mr_shivam_india12?fqnt=MXYwYmZtbjBjaGI0MQ==. Leave a ⭐ if you like it!
